@@ -54,8 +54,8 @@ _AIK requires root access._
 - Run AIK's unpackimg script.  
 - Run the mHideGP script.  
 - Run AIK's cleanup script.  
-
-_To use mHideGP with multiple image files, see aik_mHideGP._  
+  
+_To use mHideGP with multiple image files, see [aik_mHideGP](#aik_mhidegp)._  
   
 ---  
   
