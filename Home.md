@@ -27,11 +27,12 @@ _If used with a different method to unpack an image file, make sure to make chan
 - [mHideGP](#mhidegp)  
 - [concat_mHideGP](#concat_mhidegp)  
 - [aik_mHideGP](#aik_mhidegp)  
+- [prop_mHideGP](#prop_mhidegp)  
 - [get_cert_list](#get_cert_list)  
   
 **Examples**  
 - [[Android|mHideGP-Android]]  
-- [[Linux-MacOS|mHideGP-MacOS-Linux]]  
+- [[Linux-bMacOS|mHideGP-MacOS-Linux]]  
 - [[Windows|mHideGP-Windows]]  
   
 ---  
