@@ -180,7 +180,7 @@ It is easier and quicker to search a text file than waiting for a website based 
 _Especially one that has over 29,000 entries._  
   
 **Note**  
-  This script currently keeps a copy of the _HMTL_ file and the corresponding _certified.list_ file as part of the backup. These backups are not necessary but only saved for reference. They are saved to a directory named _xfiles_ in the current directory.  
+  This script currently keeps a copy of the _HMTL_ file and the corresponding _certified.list_ file as part of the backup. These backups are not necessary and only saved for reference. They are saved to a directory named _xfiles_ in the current directory.  
 
 To use the get_cert_list script. _(MacOS and Linux)_  
 - Copy get_cert_list to a directory.  
