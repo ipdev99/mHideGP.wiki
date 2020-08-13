@@ -17,7 +17,7 @@ _If used with a different method to unpack an image file, make sure to make chan
   
 - Information and download links for Android Image Kitchen and MagiskHide Props Config, can be found on xda-Developers.  
   [_Android Image Kitchen (AIK)_](https://forum.xda-developers.com/showthread.php?t=2073775) by osm0sis.  
-  [_MagiskHidePropsConfig_](https://forum.xda-developers.com/apps/magisk/module-magiskhide-props-config-t3789228) by Didgeridoohan.  
+  [_MagiskHide Props Config_](https://forum.xda-developers.com/apps/magisk/module-magiskhide-props-config-t3789228) by Didgeridoohan.  
   
 ---  
 
@@ -32,7 +32,7 @@ _If used with a different method to unpack an image file, make sure to make chan
   
 **Examples**  
 - [[Android|mHideGP-Android]]  
-- [[Linux-bMacOS|mHideGP-MacOS-Linux]]  
+- [[Linux - MacOS|mHideGP-MacOS-Linux]]  
 - [[Windows|mHideGP-Windows]]  
   
 ---  
