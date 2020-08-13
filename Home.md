@@ -31,7 +31,7 @@ _If used with a different method to unpack an image file, make sure to make chan
   
 **Examples**  
 - [[Android|mHideGP-Android]]  
-- [[Linux \| MacOS|mHideGP-MacOS-Linux]]  
+- [[Linux-MacOS|mHideGP-MacOS-Linux]]  
 - [[Windows|mHideGP-Windows]]  
   
 ---  
